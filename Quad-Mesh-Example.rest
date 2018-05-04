@@ -22,5 +22,5 @@ This brief example creates a surface mesh using quadrilateral faces.
                       [4, 4, 1, 5, 8],
                       [4, 8, 5, 2, 6]])
 
-    mesh = vtki.PolyData(points, faces.ravel())
+    mesh = vtki.PolyData(points, faces)
     mesh.Plot()
