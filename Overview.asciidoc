@@ -1,3 +1,0 @@
-Welcome to the ``vtkInterface`` wiki!
-
-This wiki contains brief code snippets that illustrate the use of ``vtkInterface``
