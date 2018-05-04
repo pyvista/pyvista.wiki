@@ -2,6 +2,6 @@ Quad Mesh Example
 -----------------
 This brief example creates a surface mesh using quadrilateral faces.
 
-..code:: python
+.. code:: python
 
     import vtkInterface as vtki
