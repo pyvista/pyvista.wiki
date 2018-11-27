@@ -1,17 +1,17 @@
-Vector data can be added to a vtkInterface object and subsequently saved using ``AddPointScalars``.  For example:
+Vector data can be added to a vtki object and subsequently saved using ``AddPointScalars``.  For example:
 
 ```python
 import numpy as np
-import vtkInterface
+import vtki
 
 x = np.arange(-10, 10, 0.25)
 y = np.arange(-10, 10, 0.25)
 z = 0
 x, y, z = np.meshgrid(x, y, z)
 data = np.column_stack((x.flatten(), y.flatten(), x.flatten()))
-grid = vtkInterface.StructuredGrid(x, y, z)
-grid.AddPointScalars(data, "data")
-grid.Write("test.vts")
+grid = vtki.StructuredGrid(x, y, z)
+grid.point_arrays["data"] = data
+grid.save("test.vts")
 
 ```
 Notice that ``Array 0 name = my point data`` when printing the grid below.
