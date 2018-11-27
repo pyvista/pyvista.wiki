@@ -3,7 +3,7 @@ Quad Mesh Example
 This brief example creates a simple surface mesh using quadrilateral faces.
 
 ```python
-import vtkInterface as vtki
+import vtki
 import numpy as np
 
 points = np.array([[0., 0., 0.],
@@ -22,5 +22,5 @@ faces = np.array([[4, 0, 4, 8, 7],
                   [4, 8, 5, 2, 6]])
 
 mesh = vtki.PolyData(points, faces)
-mesh.Plot()
+mesh.plot()
 ```
