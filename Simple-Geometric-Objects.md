@@ -1,4 +1,4 @@
-Simple geometric objects can be plotted using vtkInterface
+Simple geometric objects can be plotted using ``vtki``
 
 ```python
 import vtki
